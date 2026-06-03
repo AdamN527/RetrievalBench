@@ -1,0 +1,10 @@
+{"id": "d1", "text": "FAISS is a library for efficient similarity search and clustering of dense vectors."}
+{"id": "d2", "text": "BM25 is a bag-of-words ranking function used by search engines to score lexical relevance."}
+{"id": "d3", "text": "Cross-encoder rerankers jointly encode the query and document for higher precision."}
+{"id": "d4", "text": "Sentence-transformers produce dense embeddings well suited to semantic search."}
+{"id": "d5", "text": "Reciprocal Rank Fusion combines multiple ranked lists into a single robust ranking."}
+{"id": "d6", "text": "HNSW is an approximate nearest neighbor graph index supported by FAISS."}
+{"id": "d7", "text": "TF-IDF weights terms by frequency in a document against their rarity in the corpus."}
+{"id": "d8", "text": "Hybrid search blends lexical BM25 with dense embedding retrieval for better recall."}
+{"id": "d9", "text": "Recall measures how many relevant documents a system retrieves out of all relevant ones."}
+{"id": "d10", "text": "nDCG rewards placing highly relevant documents near the top of the ranking."}

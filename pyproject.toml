@@ -1,0 +1,75 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retrievalbench"
+version = "0.1.0"
+description = "Benchmark retrieval strategies (BM25, dense, hybrid, reranking) with LLM-based quality scoring across configurable evaluation dimensions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "OpenSourceRank contributors" }]
+keywords = ["retrieval", "rag", "benchmark", "bm25", "faiss", "embeddings", "reranking", "llm-as-judge"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Text Processing :: Indexing",
+]
+dependencies = [
+    "numpy>=1.23",
+    "pyyaml>=6.0",
+    "pydantic>=2.0",
+    "rich>=13.0",
+    "typer>=0.9",
+    "rank-bm25>=0.2.2",
+]
+
+[project.optional-dependencies]
+# Heavy ML stack for dense retrieval and reranking. Kept optional so the core
+# (BM25, metrics, config, fusion, mock judge) installs and runs anywhere.
+dense = [
+    "sentence-transformers>=2.2",
+    "faiss-cpu>=1.7",
+    "torch>=2.0",
+]
+# Hosted LLM judge backends.
+anthropic = ["anthropic>=0.40"]
+openai = ["openai>=1.0"]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.4",
+]
+all = [
+    "retrievalbench[dense,anthropic,openai,dev]",
+]
+
+[project.urls]
+Homepage = "https://github.com/anajib527/OpenSourceRank"
+Repository = "https://github.com/anajib527/OpenSourceRank"
+Issues = "https://github.com/anajib527/OpenSourceRank/issues"
+
+[project.scripts]
+retrievalbench = "retrievalbench.cli:app"
+
+[tool.setuptools.packages.find]
+include = ["retrievalbench*"]
+
+[tool.setuptools.package-data]
+retrievalbench = ["templates/*.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# E501: line length handled by formatter. UP007/UP045: keep Optional/Union for
+# py39 pydantic forward-ref resolution. B008: typer.Option-in-default is idiomatic.
+ignore = ["E501", "UP007", "UP045", "B008"]

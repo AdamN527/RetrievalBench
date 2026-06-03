@@ -1,0 +1,5 @@
+{"id": "q1", "text": "What is FAISS used for?", "relevant": {"d1": 2, "d6": 1}}
+{"id": "q2", "text": "How does BM25 rank documents?", "relevant": {"d2": 2, "d7": 1}}
+{"id": "q3", "text": "What does a cross-encoder reranker do?", "relevant": {"d3": 2}}
+{"id": "q4", "text": "How does hybrid search work?", "relevant": {"d8": 2, "d5": 1, "d2": 1, "d4": 1}}
+{"id": "q5", "text": "How is retrieval quality measured?", "relevant": {"d9": 2, "d10": 2}}
