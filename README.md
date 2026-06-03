@@ -166,6 +166,10 @@ print(to_dict(result))
 
 ## Architecture
 
+> For a deep dive into the internals — the retrieval math, RRF fusion, IR-metric
+> formulas, the LLM-judge prompt/parse loop, and how config references resolve —
+> see [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md).
+
 ```
 retrievalbench/
 ├── types.py            # Document / Query / ScoredDocument
