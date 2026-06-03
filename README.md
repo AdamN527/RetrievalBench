@@ -166,9 +166,12 @@ print(to_dict(result))
 
 ## Architecture
 
-> For a deep dive into the internals — the retrieval math, RRF fusion, IR-metric
-> formulas, the LLM-judge prompt/parse loop, and how config references resolve —
-> see [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md).
+> **Docs:**
+> [`docs/DEEP_DIVE.md`](docs/DEEP_DIVE.md) — illustrated explainer with diagrams:
+> what each retriever model does, the metric definitions with worked examples,
+> and the LLM-judge mechanics.
+> [`docs/HOW_IT_WORKS.md`](docs/HOW_IT_WORKS.md) — code-level flow and
+> file-by-file reference.
 
 ```
 retrievalbench/
