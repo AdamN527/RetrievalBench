@@ -47,9 +47,9 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/anajib527/OpenSourceRank"
-Repository = "https://github.com/anajib527/OpenSourceRank"
-Issues = "https://github.com/anajib527/OpenSourceRank/issues"
+Homepage = "https://github.com/AdamN527/RetrievalBench"
+Repository = "https://github.com/AdamN527/RetrievalBench"
+Issues = "https://github.com/AdamN527/RetrievalBench/issues"
 
 [project.scripts]
 retrievalbench = "retrievalbench.cli:app"

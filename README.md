@@ -2,7 +2,7 @@
 
 **Benchmark retrieval strategies — BM25, dense embeddings, hybrid, and reranking — with LLM-based quality scoring across configurable evaluation dimensions.**
 
-[![CI](https://github.com/anajib527/OpenSourceRank/actions/workflows/ci.yml/badge.svg)](https://github.com/anajib527/OpenSourceRank/actions/workflows/ci.yml)
+[![CI](https://github.com/AdamN527/RetrievalBench/actions/workflows/ci.yml/badge.svg)](https://github.com/AdamN527/RetrievalBench/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
